@@ -1,0 +1,301 @@
+user_id,name,bday,zip_postal,city,state_or_province,country,choice1,choice2,choice3,scholarship?
+1,Name01,12/10/2011,27940,City,CA,US,Electrical Engineering,Psychology,Computer Engineering,TRUE
+2,Name02,03/12/2011,31313,City,CA,US,Civil Engineering,Astronomy,History,TRUE
+3,Name03,09/09/2009,17995,City,CA,US,Education,Computer Engineering,Geography,TRUE
+4,Name04,04/22/2009,80268,City,CA,US,Biology,Sociology,Astronomy,TRUE
+5,Name05,06/01/2011,44022,City,CA,US,Sociology,Visual Arts,Music,TRUE
+6,Name06,04/16/2011,40871,City,CA,US,Chemistry,Electrical Engineering,Education,TRUE
+7,Name07,04/12/2010,57352,City,CA,US,Sociology,Biomedical Engineering,History,TRUE
+8,Name08,06/16/2009,66785,City,CA,US,Biology,Astronomy,Visual Arts,TRUE
+9,Name09,12/14/2009,24810,City,CA,US,Computer Science,Civil Engineering,Mechanical Engineering,TRUE
+10,Name10,01/01/2010,10815,City,CA,US,Sociology,Chemistry,Electrical Engineering,TRUE
+11,Name11,08/06/2010,06084,City,CA,US,Geography,Biomedical Engineering,Sociology,TRUE
+12,Name12,04/03/2011,38059,City,CA,US,Geography,History,Music,TRUE
+13,Name13,12/23/2011,52487,City,CA,US,Sociology,Visual Arts,Chemistry,TRUE
+14,Name14,09/22/2011,54328,City,CA,US,Civil Engineering,Biomedical Engineering,Sociology,TRUE
+15,Name15,10/02/2011,22787,City,CA,US,Biology,Sociology,Geography,TRUE
+16,Name16,10/15/2011,06297,City,CA,US,Civil Engineering,Chemistry,Anthropology,TRUE
+17,Name17,04/04/2010,43014,City,CA,US,Electrical Engineering,Civil Engineering,Visual Arts,TRUE
+18,Name18,06/25/2009,92870,City,CA,US,Mechanical Engineering,Civil Engineering,Chemistry,TRUE
+19,Name19,12/13/2009,55131,City,CA,US,Civil Engineering,Sociology,Biomedical Engineering,TRUE
+20,Name20,10/21/2010,43063,City,CA,US,Music,Sociology,Psychology,TRUE
+21,Name21,04/10/2011,43676,City,CA,US,Music,Anthropology,Education,TRUE
+22,Name22,10/15/2009,66994,City,CA,US,Electrical Engineering,Astronomy,Geology,TRUE
+23,Name23,11/21/2010,57309,City,CA,US,Sociology,Chemistry,Music,TRUE
+24,Name24,09/19/2011,96540,City,CA,US,Mechanical Engineering,Biomedical Engineering,History,TRUE
+25,Name25,05/07/2009,33869,City,CA,US,Computer Engineering,Education,Sociology,TRUE
+26,Name26,08/11/2010,69351,City,CA,US,Visual Arts,History,Computer Engineering,TRUE
+27,Name27,02/22/2010,30971,City,CA,US,Education,Computer Science,Civil Engineering,TRUE
+28,Name28,05/28/2010,12905,City,CA,US,Visual Arts,Computer Science,Astronomy,TRUE
+29,Name29,05/19/2010,80182,City,CA,US,Education,Astronomy,Sociology,TRUE
+30,Name30,05/07/2011,88267,City,CA,US,Electrical Engineering,Biomedical Engineering,Psychology,FALSE
+31,Name31,03/17/2009,50074,City,CA,US,Psychology,History,Education,FALSE
+32,Name32,06/16/2009,10611,City,CA,US,Mechanical Engineering,Education,Public Health,FALSE
+33,Name33,01/22/2010,83271,City,CA,US,Biology,Education,Chemistry,FALSE
+34,Name34,05/26/2011,74989,City,CA,US,Electrical Engineering,Computer Engineering,Mechanical Engineering,FALSE
+35,Name35,05/05/2011,84347,City,CA,US,Electrical Engineering,Psychology,Sociology,FALSE
+36,Name36,11/22/2010,51380,City,CA,US,Music,Electrical Engineering,Visual Arts,FALSE
+37,Name37,08/04/2011,81072,City,CA,US,Biology,Biomedical Engineering,Civil Engineering,FALSE
+38,Name38,10/24/2009,38058,City,CA,US,Biology,Chemistry,Public Health,FALSE
+39,Name39,05/19/2009,70912,City,CA,US,Sociology,Anthropology,Public Health,FALSE
+40,Name40,05/24/2010,62378,City,CA,US,Music,Public Health,History,FALSE
+41,Name41,10/14/2009,40558,City,CA,US,Biology,Computer Science,Astronomy,FALSE
+42,Name42,03/11/2009,24163,City,CA,US,Computer Science,History,Visual Arts,FALSE
+43,Name43,12/05/2011,09111,City,CA,US,Visual Arts,Anthropology,Geology,FALSE
+44,Name44,02/22/2009,90305,City,CA,US,Mechanical Engineering,Electrical Engineering,Biology,FALSE
+45,Name45,11/22/2011,78563,City,CA,US,Computer Engineering,Psychology,Geography,FALSE
+46,Name46,04/10/2011,66485,City,CA,US,Electrical Engineering,Biomedical Engineering,Biology,FALSE
+47,Name47,08/10/2010,69688,City,CA,US,Psychology,Chemistry,History,FALSE
+48,Name48,01/28/2009,09993,City,CA,US,Geology,Computer Engineering,Sociology,FALSE
+49,Name49,05/02/2011,01127,City,CA,US,Astronomy,Geography,Anthropology,FALSE
+50,Name50,07/14/2011,68680,City,CA,US,Anthropology,Astronomy,Geography,FALSE
+51,Name51,08/20/2010,16211,City,CA,US,Sociology,Education,Visual Arts,FALSE
+52,Name52,08/20/2011,67696,City,CA,US,Biology,Astronomy,Computer Science,FALSE
+53,Name53,12/24/2010,40339,City,CA,US,Chemistry,Geography,Mechanical Engineering,FALSE
+54,Name54,07/28/2011,45531,City,CA,US,Biomedical Engineering,Chemistry,Computer Engineering,FALSE
+55,Name55,09/18/2010,34000,City,CA,US,Mechanical Engineering,Geography,Sociology,FALSE
+56,Name56,10/28/2009,12325,City,CA,US,Geography,Chemistry,Sociology,FALSE
+57,Name57,11/07/2010,97861,City,CA,US,Education,Sociology,Music,FALSE
+58,Name58,02/20/2009,59733,City,CA,US,Geography,History,Electrical Engineering,FALSE
+59,Name59,06/11/2009,49797,City,CA,US,Biology,Sociology,Geology,FALSE
+60,Name60,08/10/2010,56700,City,CA,US,Education,Chemistry,History,FALSE
+61,Name61,05/15/2009,75108,City,CA,US,Computer Science,Computer Engineering,Mechanical Engineering,FALSE
+62,Name62,10/06/2009,78354,City,CA,US,Civil Engineering,Geography,Mechanical Engineering,FALSE
+63,Name63,08/11/2009,04031,City,CA,US,Visual Arts,Civil Engineering,History,FALSE
+64,Name64,05/24/2011,15263,City,CA,US,Geology,Biology,Public Health,FALSE
+65,Name65,04/09/2010,81459,City,CA,US,History,Anthropology,Psychology,FALSE
+66,Name66,01/01/2011,22241,City,CA,US,Music,Education,Civil Engineering,FALSE
+67,Name67,03/06/2011,06782,City,CA,US,Computer Engineering,Geology,Computer Science,FALSE
+68,Name68,09/13/2011,84738,City,CA,US,Psychology,Sociology,Biology,FALSE
+69,Name69,05/01/2010,63977,City,CA,US,Computer Science,Astronomy,Public Health,FALSE
+70,Name70,04/06/2011,96956,City,CA,US,Sociology,Mechanical Engineering,Visual Arts,FALSE
+71,Name71,01/02/2010,68391,City,CA,US,Astronomy,History,Psychology,FALSE
+72,Name72,05/20/2011,69822,City,CA,US,Geography,Computer Engineering,Computer Science,FALSE
+73,Name73,03/20/2011,94737,City,CA,US,Psychology,Music,Geography,FALSE
+74,Name74,09/03/2009,74779,City,CA,US,Psychology,Geography,Public Health,FALSE
+75,Name75,05/13/2010,46171,City,CA,US,Astronomy,Psychology,Biomedical Engineering,FALSE
+76,Name76,07/10/2010,07329,City,CA,US,Geology,Computer Engineering,History,FALSE
+77,Name77,10/02/2009,85203,City,CA,US,Geography,Biology,Astronomy,FALSE
+78,Name78,08/05/2011,43924,City,CA,US,Psychology,Music,Biomedical Engineering,FALSE
+79,Name79,02/24/2011,89773,City,CA,US,Computer Science,Public Health,Anthropology,FALSE
+80,Name80,09/07/2010,09032,City,CA,US,Sociology,Psychology,Public Health,FALSE
+81,Name81,12/06/2010,70989,City,CA,US,Anthropology,Computer Science,Education,FALSE
+82,Name82,07/07/2011,53293,City,CA,US,Geology,Biology,Music,FALSE
+83,Name83,12/01/2009,99503,City,CA,US,Chemistry,History,Education,FALSE
+84,Name84,07/27/2011,26028,City,CA,US,Geography,Geology,Education,FALSE
+85,Name85,02/02/2009,24924,City,CA,US,Electrical Engineering,Anthropology,Psychology,FALSE
+86,Name86,08/13/2010,58930,City,CA,US,Mechanical Engineering,Electrical Engineering,Music,FALSE
+87,Name87,11/15/2010,34258,City,CA,US,Biology,Astronomy,Education,TRUE
+88,Name88,09/15/2011,35548,City,CA,US,Visual Arts,History,Anthropology,FALSE
+89,Name89,10/05/2010,11475,City,CA,US,Astronomy,Computer Science,Public Health,FALSE
+90,Name90,08/18/2011,21817,City,CA,US,Chemistry,Anthropology,Geology,FALSE
+91,Name91,12/06/2009,18721,City,CA,US,Civil Engineering,Public Health,Education,FALSE
+92,Name92,11/05/2011,64941,City,CA,US,Biology,Education,Visual Arts,TRUE
+93,Name93,08/21/2010,91431,City,CA,US,Visual Arts,Biology,Music,TRUE
+94,Name94,12/05/2009,15701,City,CA,US,Biology,Biomedical Engineering,Civil Engineering,FALSE
+95,Name95,09/18/2010,03085,City,CA,US,Biology,Biomedical Engineering,Geology,FALSE
+96,Name96,06/25/2011,96932,City,CA,US,Biomedical Engineering,Biology,Electrical Engineering,FALSE
+97,Name97,04/19/2009,22123,City,CA,US,Music,Geography,Psychology,FALSE
+98,Name98,08/20/2010,78379,City,CA,US,Chemistry,History,Computer Engineering,FALSE
+99,Name99,06/27/2009,22802,City,CA,US,Education,Computer Science,Civil Engineering,TRUE
+100,Name100,07/23/2010,45271,City,CA,US,History,Psychology,Computer Engineering,TRUE
+101,Name101,05/26/2009,75565,City,CA,US,Music,Computer Science,Biomedical Engineering,TRUE
+102,Name102,04/18/2010,80171,City,CA,US,Astronomy,Civil Engineering,Music,FALSE
+103,Name103,06/15/2009,90724,City,CA,US,Biomedical Engineering,Computer Engineering,Geology,TRUE
+104,Name104,12/19/2009,50572,City,CA,US,Biomedical Engineering,Psychology,Chemistry,TRUE
+105,Name105,02/28/2011,14516,City,CA,US,Astronomy,Visual Arts,History,FALSE
+106,Name106,06/27/2010,89309,City,CA,US,Visual Arts,Chemistry,Anthropology,TRUE
+107,Name107,11/15/2010,29482,City,CA,US,Chemistry,Civil Engineering,Geology,TRUE
+108,Name108,12/07/2011,22342,City,CA,US,Computer Science,Astronomy,Chemistry,TRUE
+109,Name109,06/14/2009,24816,City,CA,US,History,Education,Anthropology,TRUE
+110,Name110,03/20/2011,85496,City,CA,US,Electrical Engineering,Astronomy,Visual Arts,TRUE
+111,Name111,05/10/2009,18078,City,CA,US,Chemistry,Public Health,Biomedical Engineering,TRUE
+112,Name112,05/15/2010,45180,City,CA,US,Education,Computer Engineering,Visual Arts,TRUE
+113,Name113,06/12/2009,01245,City,CA,US,Psychology,Astronomy,Education,FALSE
+114,Name114,07/21/2009,10152,City,CA,US,Computer Engineering,Biology,Biomedical Engineering,FALSE
+115,Name115,06/27/2011,83390,City,CA,US,Public Health,Computer Science,Anthropology,FALSE
+116,Name116,11/09/2010,74561,City,CA,US,Sociology,Geology,Biomedical Engineering,FALSE
+117,Name117,03/10/2010,23704,City,CA,US,Mechanical Engineering,Anthropology,Chemistry,FALSE
+118,Name118,08/19/2009,44659,City,CA,US,Biomedical Engineering,Computer Engineering,Geology,FALSE
+119,Name119,08/18/2010,14643,City,Not CA,US,Chemistry,Education,Biomedical Engineering,FALSE
+120,Name120,04/24/2009,70829,City,Not CA,US,Electrical Engineering,Computer Science,Education,FALSE
+121,Name121,10/13/2011,40714,City,Not CA,US,Sociology,Public Health,Education,FALSE
+122,Name122,12/21/2009,76384,City,Not CA,US,Civil Engineering,Chemistry,Visual Arts,FALSE
+123,Name123,11/20/2010,16936,City,Not CA,US,Visual Arts,Geology,Music,TRUE
+124,Name124,06/23/2009,58765,City,Not CA,US,Astronomy,Computer Engineering,History,TRUE
+125,Name125,05/06/2011,98015,City,Not CA,US,Education,Mechanical Engineering,Geology,TRUE
+126,Name126,06/03/2009,46353,City,Not CA,US,Geology,Visual Arts,Music,TRUE
+127,Name127,10/02/2009,48446,City,Not CA,US,Public Health,Psychology,Sociology,TRUE
+128,Name128,05/21/2010,54476,City,Not CA,US,Electrical Engineering,Sociology,Astronomy,TRUE
+129,Name129,10/24/2010,11458,City,Not CA,US,Sociology,Civil Engineering,Public Health,FALSE
+130,Name130,07/16/2009,72136,City,Not CA,US,Sociology,Public Health,Biology,FALSE
+131,Name131,06/15/2010,05266,City,Not CA,US,Geography,Chemistry,Sociology,FALSE
+132,Name132,07/08/2011,71414,City,Not CA,US,Chemistry,Computer Engineering,Electrical Engineering,TRUE
+133,Name133,05/01/2010,85479,City,Not CA,US,Civil Engineering,Sociology,Computer Science,TRUE
+134,Name134,10/06/2010,04849,City,Not CA,US,Anthropology,Computer Engineering,History,FALSE
+135,Name135,10/02/2009,27602,City,Not CA,US,Mechanical Engineering,Psychology,Chemistry,TRUE
+136,Name136,09/02/2011,02929,City,Not CA,US,Visual Arts,Sociology,History,FALSE
+137,Name137,10/09/2011,21065,City,Not CA,US,History,Music,Electrical Engineering,FALSE
+138,Name138,05/09/2010,10136,City,Not CA,US,Biology,Civil Engineering,Biomedical Engineering,FALSE
+139,Name139,04/08/2010,01622,City,Not CA,US,Anthropology,Biomedical Engineering,Computer Engineering,FALSE
+140,Name140,02/11/2011,80071,City,Not CA,US,Education,Psychology,Sociology,TRUE
+141,Name141,06/04/2010,40462,City,Not CA,US,Sociology,History,Biology,TRUE
+142,Name142,04/15/2011,59558,City,Not CA,US,Civil Engineering,Geology,Computer Engineering,TRUE
+143,Name143,08/02/2011,22307,City,Not CA,US,Public Health,History,Psychology,FALSE
+144,Name144,12/18/2010,20216,City,Not CA,US,Visual Arts,Civil Engineering,Music,FALSE
+145,Name145,10/02/2010,79784,City,Not CA,US,Mechanical Engineering,Public Health,Biology,FALSE
+146,Name146,10/19/2011,81060,City,Not CA,US,History,Biomedical Engineering,Visual Arts,FALSE
+147,Name147,01/10/2010,64428,City,Not CA,US,Civil Engineering,Psychology,Visual Arts,TRUE
+148,Name148,08/01/2010,14638,City,Not CA,US,Computer Science,Biology,Mechanical Engineering,FALSE
+149,Name149,01/12/2010,65242,City,Not CA,US,Astronomy,Geography,Biomedical Engineering,TRUE
+150,Name150,04/13/2010,44974,City,Not CA,US,Sociology,Civil Engineering,Anthropology,FALSE
+151,Name151,05/24/2010,81107,City,Not CA,US,Psychology,History,Sociology,TRUE
+152,Name152,06/06/2011,51288,City,Not CA,US,Sociology,Geology,Computer Engineering,TRUE
+153,Name153,01/22/2010,93875,City,Not CA,US,Mechanical Engineering,Biomedical Engineering,Geography,FALSE
+154,Name154,10/03/2010,55506,City,Not CA,US,Chemistry,Public Health,Anthropology,FALSE
+155,Name155,11/26/2011,12442,City,Not CA,US,Civil Engineering,Sociology,Astronomy,TRUE
+156,Name156,05/09/2009,32783,City,Not CA,US,Psychology,Civil Engineering,Visual Arts,FALSE
+157,Name157,11/11/2011,85473,City,Not CA,US,Electrical Engineering,Sociology,Computer Engineering,FALSE
+158,Name158,07/02/2011,76726,City,Not CA,US,Biomedical Engineering,Geology,Geography,TRUE
+159,Name159,07/25/2010,40254,City,Not CA,US,Anthropology,Electrical Engineering,Mechanical Engineering,FALSE
+160,Name160,12/02/2009,29045,City,Not CA,US,Civil Engineering,Mechanical Engineering,Anthropology,TRUE
+161,Name161,08/17/2009,58814,City,Not CA,US,History,Mechanical Engineering,Geology,TRUE
+162,Name162,07/25/2010,46784,City,Not CA,US,Astronomy,Biomedical Engineering,Computer Science,FALSE
+163,Name163,06/28/2009,69281,City,Not CA,US,Music,Computer Engineering,Civil Engineering,TRUE
+164,Name164,04/08/2011,99026,City,Not CA,US,Mechanical Engineering,Anthropology,Astronomy,TRUE
+165,Name165,11/12/2011,12380,City,Not CA,US,Music,Anthropology,Computer Science,TRUE
+166,Name166,12/28/2011,24414,City,Not CA,US,Psychology,Biomedical Engineering,Civil Engineering,TRUE
+167,Name167,12/05/2009,49992,City,Not CA,US,Geology,Music,Chemistry,FALSE
+168,Name168,07/12/2010,26593,City,Not CA,US,Biomedical Engineering,Civil Engineering,Computer Science,TRUE
+169,Name169,09/07/2010,57391,City,Not CA,US,Education,Music,Astronomy,FALSE
+170,Name170,08/14/2010,67737,City,Not CA,US,Psychology,Geography,Astronomy,TRUE
+171,Name171,11/04/2011,83675,City,Not CA,US,Sociology,Education,Music,FALSE
+172,Name172,05/27/2009,41934,City,Not CA,US,Chemistry,Education,Electrical Engineering,FALSE
+173,Name173,02/05/2009,59297,City,Not CA,US,Civil Engineering,Biology,Anthropology,FALSE
+174,Name174,07/24/2011,66960,City,Not CA,US,Civil Engineering,Visual Arts,Anthropology,FALSE
+175,Name175,12/06/2011,66601,City,Not CA,US,Mechanical Engineering,Public Health,Education,FALSE
+176,Name176,08/15/2009,41733,City,Not CA,US,Geography,Computer Science,Computer Engineering,TRUE
+177,Name177,09/11/2011,92815,City,Not CA,US,Civil Engineering,Geology,Education,FALSE
+178,Name178,01/09/2011,39786,City,Not CA,US,Geology,Mechanical Engineering,Chemistry,FALSE
+179,Name179,08/17/2010,36751,City,Not CA,US,Sociology,Public Health,Electrical Engineering,FALSE
+180,Name180,08/07/2010,78872,City,Not CA,US,Mechanical Engineering,Biomedical Engineering,Computer Engineering,FALSE
+181,Name181,08/15/2011,05099,City,Not CA,US,Sociology,Astronomy,Biology,FALSE
+182,Name182,11/02/2009,51152,City,Not CA,US,Public Health,History,Anthropology,TRUE
+183,Name183,10/09/2011,84013,City,Not CA,US,Electrical Engineering,Chemistry,History,FALSE
+184,Name184,03/23/2010,65591,City,Not CA,US,Public Health,Sociology,Biology,TRUE
+185,Name185,01/20/2011,11879,City,Not CA,US,Biology,Civil Engineering,Psychology,FALSE
+186,Name186,06/16/2010,37408,City,Not CA,US,Education,Computer Engineering,Geography,TRUE
+187,Name187,06/18/2009,72693,City,Not CA,US,Biomedical Engineering,Sociology,Chemistry,FALSE
+188,Name188,05/13/2009,22763,City,Not CA,US,Public Health,Astronomy,Chemistry,FALSE
+189,Name189,01/12/2011,22124,City,Not CA,US,Computer Engineering,Computer Science,Astronomy,FALSE
+190,Name190,10/28/2010,99101,City,Not CA,US,Biology,Public Health,Electrical Engineering,TRUE
+191,Name191,06/15/2009,03843,City,Not CA,US,Chemistry,Computer Science,Astronomy,FALSE
+192,Name192,06/25/2009,12378,City,Not CA,US,Public Health,Biomedical Engineering,Biology,FALSE
+193,Name193,10/26/2011,98282,City,Not CA,US,Electrical Engineering,Biology,Music,FALSE
+194,Name194,10/07/2010,76245,City,Not CA,US,Anthropology,Geography,Computer Science,FALSE
+195,Name195,10/20/2011,14102,City,Not CA,US,Anthropology,Civil Engineering,Chemistry,FALSE
+196,Name196,04/21/2010,10325,City,Not CA,US,Astronomy,Electrical Engineering,Anthropology,FALSE
+197,Name197,12/04/2010,11155,City,Not CA,US,Biology,Geography,Mechanical Engineering,TRUE
+198,Name198,04/04/2011,35305,City,Not CA,US,Astronomy,Visual Arts,Civil Engineering,TRUE
+199,Name199,01/04/2011,67657,City,Not CA,US,Geography,Electrical Engineering,Sociology,TRUE
+200,Name200,11/18/2011,12209,City,Not CA,US,History,Geography,Computer Science,FALSE
+201,Name201,07/17/2009,41163,City,Not CA,US,Computer Science,Biomedical Engineering,Astronomy,TRUE
+202,Name202,06/04/2009,78051,City,Not CA,US,Electrical Engineering,Visual Arts,Computer Science,FALSE
+203,Name203,12/19/2011,48377,City,Not CA,US,Biomedical Engineering,Biology,Education,FALSE
+204,Name204,09/23/2009,16218,City,Not CA,US,Biomedical Engineering,Electrical Engineering,Chemistry,TRUE
+205,Name205,02/01/2011,11042,City,Not CA,US,Sociology,Civil Engineering,Visual Arts,TRUE
+206,Name206,12/14/2010,29037,City,Not CA,US,Computer Science,Civil Engineering,Chemistry,FALSE
+207,Name207,03/12/2009,00307,City,Not CA,US,Sociology,Electrical Engineering,Chemistry,FALSE
+208,Name208,06/13/2011,93942,City,Not CA,US,Public Health,History,Computer Engineering,FALSE
+209,Name209,03/07/2011,08955,City,Not CA,US,History,Civil Engineering,Biology,FALSE
+210,Name210,10/19/2009,70683,City,Not CA,US,Computer Engineering,Civil Engineering,Mechanical Engineering,FALSE
+211,Name211,09/07/2010,96457,City,Not CA,US,Psychology,Geography,Computer Science,FALSE
+212,Name212,07/02/2010,42566,City,Not CA,US,Astronomy,Civil Engineering,Anthropology,FALSE
+213,Name213,04/10/2010,75541,City,Not CA,US,Astronomy,Biomedical Engineering,Public Health,FALSE
+214,Name214,06/10/2010,72731,City,Not CA,US,Civil Engineering,Biomedical Engineering,Electrical Engineering,FALSE
+215,Name215,12/22/2010,38153,City,Not CA,US,Music,Computer Science,Public Health,FALSE
+216,Name216,06/17/2009,10000,City,Not CA,US,Civil Engineering,History,Electrical Engineering,FALSE
+217,Name217,01/13/2010,83606,City,Not CA,US,Astronomy,Public Health,History,FALSE
+218,Name218,05/16/2011,06334,City,Not CA,US,Education,Music,Astronomy,FALSE
+219,Name219,11/05/2010,00241,City,Not CA,US,Astronomy,Visual Arts,Mechanical Engineering,FALSE
+220,Name220,09/03/2010,98304,City,Not CA,US,Visual Arts,Astronomy,Public Health,FALSE
+221,Name221,11/13/2011,34951,City,Not CA,US,Geology,Civil Engineering,Biomedical Engineering,FALSE
+222,Name222,05/12/2010,42110,City,Not CA,US,Music,Public Health,Anthropology,FALSE
+223,Name223,02/09/2010,41016,City,Not CA,US,Civil Engineering,Astronomy,Electrical Engineering,FALSE
+224,Name224,10/28/2011,80108,City,Not CA,US,Biology,Psychology,Civil Engineering,FALSE
+225,Name225,06/24/2011,35275,City,Not CA,US,Computer Science,Anthropology,Sociology,FALSE
+226,Name226,02/25/2011,06205,City,Not CA,US,Computer Science,Sociology,Astronomy,FALSE
+227,Name227,11/05/2010,90021,City,Not CA,US,History,Anthropology,Music,FALSE
+228,Name228,01/09/2010,07809,City,Not CA,US,Education,Electrical Engineering,Sociology,FALSE
+229,Name229,07/15/2011,85125,City,Not CA,US,Public Health,Mechanical Engineering,Civil Engineering,FALSE
+230,Name230,04/14/2009,08718,City,Not CA,US,History,Computer Engineering,Civil Engineering,FALSE
+231,Name231,10/27/2009,11677,City,Not CA,US,Public Health,Biomedical Engineering,Astronomy,FALSE
+232,Name232,08/28/2010,55920,City,Not CA,US,Anthropology,Sociology,Geography,FALSE
+233,Name233,09/04/2009,42553,City,Not CA,US,Biomedical Engineering,Education,Visual Arts,FALSE
+234,Name234,03/03/2010,64839,City,Not CA,US,Visual Arts,Public Health,Anthropology,FALSE
+235,Name235,07/13/2011,18255,City,Not CA,US,Biomedical Engineering,Electrical Engineering,Public Health,FALSE
+236,Name236,11/28/2010,13252,City,Not CA,US,Psychology,Biomedical Engineering,Computer Engineering,FALSE
+237,Name237,01/26/2009,71430,City,Not CA,US,Computer Science,Public Health,Visual Arts,FALSE
+238,Name238,05/17/2009,00590,City,Not CA,US,Computer Science,Biomedical Engineering,Geography,FALSE
+239,Name239,01/14/2009,71750,City,Not CA,US,Civil Engineering,Astronomy,Geography,FALSE
+240,Name240,11/07/2010,33473,City,Not CA,US,Civil Engineering,Sociology,Astronomy,FALSE
+241,Name241,10/06/2011,88308,City,Not CA,US,Anthropology,Music,Computer Science,FALSE
+242,Name242,06/24/2011,72299,City,Not CA,US,Geography,Biology,Education,FALSE
+243,Name243,12/25/2011,71006,City,Not CA,US,Sociology,Biomedical Engineering,Computer Engineering,FALSE
+244,Name244,09/10/2011,60142,City,Not CA,US,Computer Science,Sociology,Mechanical Engineering,FALSE
+245,Name245,02/22/2009,60244,City,Not CA,US,Public Health,Chemistry,Geography,FALSE
+246,Name246,11/08/2011,31748,City,Not CA,US,Psychology,Education,Geography,FALSE
+247,Name247,07/19/2010,67772,City,Not CA,US,Electrical Engineering,Geology,Public Health,FALSE
+248,Name248,03/26/2010,65428,City,Not CA,US,Biomedical Engineering,Geography,Chemistry,FALSE
+249,Name249,05/22/2011,86223,City,Not CA,US,Psychology,Geology,Geography,FALSE
+250,Name250,03/24/2011,37404,City,Not CA,US,Geography,Public Health,Biology,FALSE
+251,Name251,08/06/2011,93376,City,Not CA,US,Education,Biomedical Engineering,Civil Engineering,FALSE
+252,Name252,10/24/2009,80512,City,Not CA,US,Mechanical Engineering,Geology,Music,FALSE
+253,Name253,03/02/2010,15555,City,Not CA,US,Visual Arts,Mechanical Engineering,Public Health,FALSE
+254,Name254,05/22/2011,46226,City,Not CA,US,Geology,Civil Engineering,Visual Arts,FALSE
+255,Name255,04/05/2011,06313,City,Not CA,US,Biology,Public Health,Sociology,FALSE
+256,Name256,05/04/2010,50059,City,Not CA,US,Education,Biology,Astronomy,FALSE
+257,Name257,09/18/2009,18108,City,Not CA,US,History,Education,Geography,FALSE
+258,Name258,03/05/2009,20228,City,Not CA,US,Mechanical Engineering,Geology,Anthropology,FALSE
+259,Name259,12/25/2009,90264,City,Not CA,US,Civil Engineering,Biology,Psychology,FALSE
+260,Name260,06/07/2011,13182,City,Not CA,US,Sociology,Education,History,FALSE
+261,Name261,03/27/2009,23250,City,Not CA,US,Biology,Civil Engineering,Geography,FALSE
+262,Name262,09/09/2011,47340,City,Not CA,US,Chemistry,Computer Science,Biology,FALSE
+263,Name263,07/08/2010,41964,City,Not CA,US,Biomedical Engineering,Public Health,Visual Arts,FALSE
+264,Name264,08/02/2010,98920,City,Not CA,US,Visual Arts,Civil Engineering,Computer Science,FALSE
+265,Name265,09/28/2009,87058,City,Not CA,US,Anthropology,Visual Arts,Computer Science,FALSE
+266,Name266,02/10/2010,07051,City,Not CA,US,Chemistry,Astronomy,Biology,FALSE
+267,Name267,05/24/2011,88777,City,Not CA,US,Astronomy,Computer Engineering,Computer Science,FALSE
+268,Name268,11/13/2009,25584,City,Not CA,US,Geography,Geology,Electrical Engineering,FALSE
+269,Name269,04/10/2009,30670,City,Not CA,US,Visual Arts,Geology,Biology,FALSE
+270,Name270,11/06/2009,07883,City,Not CA,US,Computer Engineering,Public Health,Computer Science,FALSE
+271,Name271,04/19/2011,67001,City,Not CA,US,Geography,Public Health,Astronomy,FALSE
+272,Name272,10/21/2010,10169,City,Not CA,Not US,Visual Arts,Astronomy,Geology,FALSE
+273,Name273,02/15/2010,16547,City,Not CA,Not US,Biology,Computer Science,Electrical Engineering,FALSE
+274,Name274,04/15/2011,85990,City,Not CA,Not US,History,Biomedical Engineering,Civil Engineering,FALSE
+275,Name275,03/08/2010,73616,City,Not CA,Not US,Electrical Engineering,Visual Arts,Chemistry,FALSE
+276,Name276,08/07/2010,26569,City,Not CA,Not US,Music,Visual Arts,Geology,FALSE
+277,Name277,05/17/2009,94005,City,Not CA,Not US,Education,Geology,Visual Arts,FALSE
+278,Name278,02/01/2011,81975,City,Not CA,Not US,Chemistry,Sociology,Anthropology,FALSE
+279,Name279,04/06/2009,76582,City,Not CA,Not US,Education,Sociology,Anthropology,FALSE
+280,Name280,03/22/2011,99486,City,Not CA,Not US,Astronomy,Music,Anthropology,FALSE
+281,Name281,04/10/2010,50520,City,Not CA,Not US,Computer Science,Computer Engineering,Mechanical Engineering,FALSE
+282,Name282,02/19/2010,06486,City,Not CA,Not US,Anthropology,Biology,Public Health,FALSE
+283,Name283,02/01/2011,31779,City,Not CA,Not US,Geography,History,Music,FALSE
+284,Name284,03/26/2011,84672,City,Not CA,Not US,Geography,Public Health,Visual Arts,FALSE
+285,Name285,04/08/2010,51114,City,Not CA,Not US,Music,Chemistry,Sociology,FALSE
+286,Name286,04/22/2009,64249,City,Not CA,Not US,Computer Science,Psychology,Computer Engineering,FALSE
+287,Name287,07/02/2011,08278,City,Not CA,Not US,Sociology,History,Geology,TRUE
+288,Name288,09/23/2010,65548,City,Not CA,Not US,Music,Visual Arts,Sociology,FALSE
+289,Name289,03/28/2009,34583,City,Not CA,Not US,Public Health,Biomedical Engineering,Sociology,FALSE
+290,Name290,06/04/2011,30867,City,Not CA,Not US,Biology,Music,Computer Engineering,TRUE
+291,Name291,09/18/2010,67889,City,Not CA,Not US,Astronomy,Education,Geography,FALSE
+292,Name292,06/04/2009,91281,City,Not CA,Not US,History,Public Health,Computer Science,FALSE
+293,Name293,03/15/2009,62339,City,Not CA,Not US,Chemistry,Psychology,Biology,FALSE
+294,Name294,06/03/2009,67091,City,Not CA,Not US,Chemistry,Anthropology,Sociology,FALSE
+295,Name295,03/20/2010,79786,City,Not CA,Not US,Astronomy,Public Health,Music,FALSE
+296,Name296,01/23/2010,92001,City,Not CA,Not US,Geography,Computer Engineering,Astronomy,FALSE
+297,Name297,01/23/2010,83343,City,Not CA,Not US,Biomedical Engineering,Music,Geology,FALSE
+298,Name298,11/06/2011,11186,City,Not CA,Not US,Geography,Music,Computer Engineering,FALSE
+299,Name299,07/18/2009,76493,City,Not CA,Not US,Education,Sociology,History,FALSE
+300,Name300,03/01/2009,33161,City,Not CA,Not US,Computer Science,Visual Arts,Music,FALSE
