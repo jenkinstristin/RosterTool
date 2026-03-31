@@ -6,7 +6,9 @@ from Project import Project
 from Participant import Participant
 
 projectsList = []
+availableProjects = []
 participantsList = []
+availableParticipants = []
 
 # Read csv and create array of Project.py objects
 filename = 'Projects.csv'
@@ -19,6 +21,7 @@ with open(filename, newline='') as f:
             print(f'ID: {curProject.proj_id} | Project Name: {curProject.project_name} | Subject Area: {curProject.subject_area} | Mentor: {curProject.mentor} | Max Participants: {curProject.max_participants}')
 
         print("Projects read from CSV and loaded")
+        availableProjects = projectsList
     except csv.Error as e:
         sys.exit(f'file {filename}, line {reader.line_num}: {e}')
 
@@ -33,8 +36,15 @@ with open(filename, newline='') as f2:
             print(f'ID: {curParticipant.user_id} | Name: {curParticipant.name} | Birthday: {curParticipant.bday} | Zip/Postal: {curParticipant.zip_postal} | City: {curParticipant.city} | State/Province: {curParticipant.state_or_province} | Country: {curParticipant.country} | Choice1: {curParticipant.choice1}) | Choice2: {curParticipant.choice2} | Choice3: {curParticipant.choice3} | Scholarship: {curParticipant.scholarship}')
 
         print("Participants read from CSV and loaded")
- 
+        availableParticipants = participantsList
 
     except csv.Error as e:
         sys.exit(f'file {filename}, line {reader2.line_num}: {e}')
 
+# Call functions to iterate through availableProjects that have space
+while (availableProjects):
+    for project in availableProjects:
+        availableProjects.remove(project)
+        print(f'project {project} removed')
+
+print("availableProjects is empty")
